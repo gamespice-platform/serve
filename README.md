@@ -68,11 +68,7 @@ No game vendors it, since it is a command-line tool and not a Godot addon.
 
 The whole collection is at [zeesgames.com](https://zeesgames.com).
 
-## Licence
-
-MIT, see [LICENSE](LICENSE). A GameSpice tool built with Claude Code, with a shell self-test you can run offline (see Testing). The games in [Zee's Games](https://zeesgames.com) run on GameSpice servers, but they do not vendor this tool; it is a command-line helper you install on your own machine. Report bugs on the [issue tracker](https://github.com/gamespice-platform/serve/issues).
-
-## Status: work in progress
+## Status
 
 GameSpice is large and still a big work in progress, in active development. A lot of it works, but it is not ready for general use yet. APIs, addon versions and layouts can change, so expect rough edges and breaking changes. No dates are promised.
 
@@ -82,3 +78,7 @@ It is also a very large codebase: 94 public repositories in this organisation, m
 - In use: games in Zee's Games run it on live servers.
 - Not ready: the API is still moving; the latest tag is `v0.1.7` and any tag can still bring breaking changes.
 - Problems and plans: [issue tracker](https://github.com/gamespice-platform/serve/issues).
+
+## Licence
+
+MIT, see [LICENSE](LICENSE). A GameSpice tool built with Claude Code, with a shell self-test you can run offline (see Testing). The games in [Zee's Games](https://zeesgames.com) run on GameSpice servers, but they do not vendor this tool; it is a command-line helper you install on your own machine. Report bugs on the [issue tracker](https://github.com/gamespice-platform/serve/issues).
