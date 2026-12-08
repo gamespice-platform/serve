@@ -2,7 +2,7 @@
 
 GameSpice Server is very configurable (cvars, flags, `server.cfg`, `autoexec.cfg`, `+command` arguments, RCON, layered config from file, environment and command line). `gsserve` is the easy way in.
 
-## Install
+## Install / Getting started
 
 ```bash
 ./install.sh                         # symlinks into ~/.local/bin
@@ -21,14 +21,14 @@ gsserve -- +sv_cheats 1 +map dm_box # pass cvars and commands to the server
 
 The first run writes a commented `server.cfg` under `~/.config/gsserve`, generates an RCON password and prints it once. Later runs read the file and never touch it.
 
-## What it does for you
+## What it does
 
-| Behaviour | Why |
-| --- | --- |
-| Prints the address a friend can paste, including a LAN address | "It started but my friend cannot connect" is nearly always a bind address or firewall, and knowing which address the server is on is the first step. |
-| Refuses a guessable RCON password | An empty one is fine and means RCON does not listen at all. A placeholder copied from a template or forum post is refused. |
-| Never puts the RCON password on a command line | `server.cfg` is written mode 600 first. Command lines and the environment are readable by other processes and end up in bug reports. |
-| Never overwrites `server.cfg` | Your edits are the server's configuration. |
+| Behaviour | Why | State |
+| --- | --- | --- |
+| Prints the address a friend can paste, including a LAN address | "It started but my friend cannot connect" is nearly always a bind address or firewall, and knowing which address the server is on is the first step. | Works |
+| Refuses a guessable RCON password | An empty one is fine and means RCON does not listen at all. A placeholder copied from a template or forum post is refused. | Works |
+| Never puts the RCON password on a command line | `server.cfg` is written mode 600 first. Command lines and the environment are readable by other processes and end up in bug reports. | Works |
+| Never overwrites `server.cfg` | Your edits are the server's configuration. | Works |
 
 ## Options
 
@@ -57,6 +57,11 @@ The generated systemd unit lists them under `RestartPreventExitStatus`.
 ## Testing
 
 Run `tests/selftest.sh`. It does not start a real server: a fake `godot` on `PATH` stands in for the engine, so it runs on a machine that has none.
+
+## Documentation
+
+- [`docs/design.md`](docs/design.md): GameSpice Serve design.
+- [`docs/history.md`](docs/history.md): GameSpice Serve history.
 
 ## Used by
 
