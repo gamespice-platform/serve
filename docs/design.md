@@ -1,10 +1,12 @@
+<p align="right"><a href="../README.md">← Back to README</a></p>
+
 # GameSpice Serve design
 
 Why the launcher does what it does, and what it deliberately leaves out. The one-line rules are in [CLAUDE.md](../CLAUDE.md).
 
 ## A launcher, not a framework
 
-It finds the Godot runtime, picks a config directory, writes a commented `server.cfg` the first time, checks a couple of things that are dangerous to get wrong, prints a join address, and execs the engine ([PLATFORM.md](../../../PLATFORM.md) item 9). Everything else stays in gs-server. If a change here starts looking like server behaviour rather than server *starting*, it is in the wrong repository.
+It finds the Godot runtime, picks a config directory, writes a commented `server.cfg` the first time, checks a couple of things that are dangerous to get wrong, prints a join address, and execs the engine ([PLATFORM.md](../../../../PLATFORM.md) item 9). Everything else stays in gs-server. If a change here starts looking like server behaviour rather than server *starting*, it is in the wrong repository.
 
 ## The four things it exists to get right
 

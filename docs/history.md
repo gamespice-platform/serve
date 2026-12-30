@@ -1,3 +1,5 @@
+<p align="right"><a href="../README.md">← Back to README</a></p>
+
 # GameSpice Serve history
 
 Two bash traps, both found by the self-test. The rules they left are in [CLAUDE.md](../CLAUDE.md).
